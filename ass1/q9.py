@@ -1,0 +1,6 @@
+l1=input("Enter 1st array:")
+l1=list(map(int,l1.split(" ")))
+l2=input("Enter 2nd array:")
+l2=list(l2.split(" "))
+l=list(zip(l1,l2))
+print(l)
